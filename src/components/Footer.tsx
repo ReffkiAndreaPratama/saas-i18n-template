@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { useTranslations } from "next-intl";
-import { routing } from "@/i18n/routing";
+import { useLocale, useTranslations } from "next-intl";
 
 export function Footer() {
   const t = useTranslations("Footer");
+  const locale = useLocale();
 
   return (
     <footer className="border-t border-slate-200 bg-white">
@@ -17,22 +17,23 @@ export function Footer() {
           <div className="flex gap-12">
             <div className="space-y-2">
               <p className="text-sm font-semibold text-slate-900">{t("product")}</p>
-              <Link href={`/${routing.defaultLocale}/#features`} className="block text-sm text-slate-500 hover:text-slate-900">
+              <Link href={`/${locale}/#features`} className="block text-sm text-slate-500 hover:text-slate-900">
                 {t("product")}
               </Link>
-              <Link href={`/${routing.defaultLocale}/pricing`} className="block text-sm text-slate-500 hover:text-slate-900">
+              <Link href={`/${locale}/pricing`} className="block text-sm text-slate-500 hover:text-slate-900">
                 {t("pricing")}
               </Link>
             </div>
             <div className="space-y-2">
               <p className="text-sm font-semibold text-slate-900">{t("company")}</p>
-              <a href="#" className="block text-sm text-slate-500 hover:text-slate-900">{t("about")}</a>
-              <a href="#" className="block text-sm text-slate-500 hover:text-slate-900">{t("careers")}</a>
+              <Link href={`/${locale}/about`} className="block text-sm text-slate-500 hover:text-slate-900">{t("about")}</Link>
+              <Link href={`/${locale}/careers`} className="block text-sm text-slate-500 hover:text-slate-900">{t("careers")}</Link>
+              <Link href={`/${locale}/contact`} className="block text-sm text-slate-500 hover:text-slate-900">{t("contact")}</Link>
             </div>
             <div className="space-y-2">
               <p className="text-sm font-semibold text-slate-900">{t("legal")}</p>
-              <a href="#" className="block text-sm text-slate-500 hover:text-slate-900">{t("privacy")}</a>
-              <a href="#" className="block text-sm text-slate-500 hover:text-slate-900">{t("terms")}</a>
+              <Link href={`/${locale}/privacy`} className="block text-sm text-slate-500 hover:text-slate-900">{t("privacy")}</Link>
+              <Link href={`/${locale}/terms`} className="block text-sm text-slate-500 hover:text-slate-900">{t("terms")}</Link>
             </div>
           </div>
         </div>

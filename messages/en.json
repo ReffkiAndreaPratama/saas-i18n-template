@@ -63,21 +63,37 @@
         "name": "Starter",
         "price": "$0",
         "description": "For individuals exploring the product.",
-        "features": ["1 project", "Basic analytics", "Community support", "Email support"]
+        "features": [
+          "1 project",
+          "Basic analytics",
+          "Community support",
+          "Email support"
+        ]
       },
       "pro": {
         "name": "Pro",
         "price": "$19",
         "description": "For growing teams that need more power.",
-        "features": ["Unlimited projects", "Advanced analytics", "Priority support", "Custom integrations"]
+        "features": [
+          "Unlimited projects",
+          "Advanced analytics",
+          "Priority support",
+          "Custom integrations"
+        ]
       },
       "business": {
         "name": "Business",
         "price": "$49",
         "description": "For organizations with advanced needs.",
-        "features": ["Everything in Pro", "SSO & roles", "Dedicated manager", "SLA guarantee"]
+        "features": [
+          "Everything in Pro",
+          "SSO & roles",
+          "Dedicated manager",
+          "SLA guarantee"
+        ]
       }
-    }
+    },
+    "checkoutNotConnected": "Example pricing only. Checkout, payments, and plan enforcement are not connected."
   },
   "Auth": {
     "loginTitle": "Welcome back",
@@ -93,7 +109,35 @@
     "haveAccount": "Already have an account?",
     "registerLink": "Sign up",
     "loginLink": "Sign in",
-    "forgotPassword": "Forgot password?"
+    "forgotPassword": "Forgot password?",
+    "passwordConfirm": "Confirm password",
+    "loginPending": "Signing in…",
+    "registerPending": "Creating account…",
+    "forgotPasswordTitle": "Reset your password",
+    "forgotPasswordSubtitle": "Enter your email and we will send reset instructions.",
+    "forgotPasswordSent": "If an account exists, reset instructions have been sent.",
+    "forgotPasswordButton": "Send reset instructions",
+    "resetPasswordTitle": "Choose a new password",
+    "resetPasswordSubtitle": "Use at least 8 characters. This link expires in 1 hour.",
+    "resetPasswordButton": "Reset password",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "invalidEmail": "Please enter a valid email address.",
+      "passwordShort": "Password must be at least 8 characters.",
+      "passwordLong": "Password is too long.",
+      "passwordMismatch": "Passwords do not match.",
+      "emailExists": "An account with this email already exists.",
+      "invalidCredentials": "Email or password is incorrect.",
+      "invalidToken": "This reset link is invalid or has expired.",
+      "invalidStatus": "Invalid status.",
+      "invalid": "Invalid value.",
+      "tooLong": "One or more fields are too long.",
+      "notFound": "Not found.",
+      "unauthorized": "Please sign in.",
+      "tooManyAttempts": "Too many attempts. Please try again later.",
+      "forbiddenOrigin": "This request was blocked because it came from an untrusted origin.",
+      "server": "Something went wrong. Please try again."
+    }
   },
   "Dashboard": {
     "title": "Dashboard",
@@ -102,7 +146,11 @@
       "revenue": "Revenue",
       "users": "Active users",
       "conversion": "Conversion",
-      "growth": "Growth"
+      "growth": "Growth",
+      "projects": "Projects",
+      "customers": "Customers",
+      "activeProjects": "Active projects",
+      "completedProjects": "Completed projects"
     },
     "recentActivity": "Recent activity",
     "activityEmpty": "Connect your data source to see activity here.",
@@ -111,12 +159,14 @@
       "projects": "Projects",
       "customers": "Customers",
       "settings": "Settings",
-      "backToHome": "Back to home"
+      "backToHome": "Back to home",
+      "logout": "Log out"
     }
   },
   "Footer": {
     "tagline": "Build faster. Grow smarter.",
     "product": "Product",
+    "pricing": "Pricing",
     "company": "Company",
     "legal": "Legal",
     "about": "About",
@@ -128,5 +178,119 @@
   },
   "LanguageSwitcher": {
     "label": "Language"
+  },
+  "Projects": {
+    "title": "Projects",
+    "addTitle": "Add project",
+    "name": "Project name",
+    "description": "Description",
+    "status": "Status",
+    "statuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived"
+    },
+    "addButton": "Add project",
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Delete this project?",
+    "empty": "No projects yet. Add your first project.",
+    "errors": {
+      "nameRequired": "Project name is required.",
+      "tooLong": "One or more fields are too long.",
+      "invalidStatus": "Invalid status.",
+      "unauthorized": "Please sign in.",
+      "notFound": "Project not found.",
+      "server": "Something went wrong. Please try again.",
+      "tooManyAttempts": "Too many attempts. Please try again later.",
+      "forbiddenOrigin": "This request was blocked because it came from an untrusted origin."
+    },
+    "search": "Search",
+    "searchPlaceholder": "Search…",
+    "filterStatus": "Filter by status",
+    "allStatuses": "All statuses",
+    "noResults": "No results match your search."
+  },
+  "Customers": {
+    "title": "Customers",
+    "addTitle": "Add customer",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "phone": "Phone",
+    "addButton": "Add customer",
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Delete this customer?",
+    "empty": "No customers yet. Add your first customer.",
+    "errors": {
+      "nameRequired": "Customer name is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "tooLong": "One or more fields are too long.",
+      "unauthorized": "Please sign in.",
+      "notFound": "Customer not found.",
+      "server": "Something went wrong. Please try again.",
+      "tooManyAttempts": "Too many attempts. Please try again later.",
+      "forbiddenOrigin": "This request was blocked because it came from an untrusted origin."
+    },
+    "search": "Search",
+    "searchPlaceholder": "Search…",
+    "noResults": "No results match your search."
+  },
+  "Settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "save": "Save",
+    "preferences": "Preferences",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "notifications": "Enable notifications",
+    "password": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordConfirm": "Confirm new password",
+    "changePassword": "Change password",
+    "profileSaved": "Profile saved.",
+    "preferencesSaved": "Preferences saved.",
+    "passwordSaved": "Password changed.",
+    "errors": {
+      "nameRequired": "Name is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "emailExists": "An account with this email already exists.",
+      "passwordShort": "Password must be at least 8 characters.",
+      "passwordLong": "Password is too long.",
+      "passwordMismatch": "Passwords do not match.",
+      "invalidCredentials": "Current password is incorrect.",
+      "invalid": "Invalid value.",
+      "notFound": "Not found.",
+      "unauthorized": "Please sign in.",
+      "server": "Something went wrong. Please try again.",
+      "tooManyAttempts": "Too many attempts. Please try again later.",
+      "forbiddenOrigin": "This request was blocked because it came from an untrusted origin."
+    }
+  },
+  "Info": {
+    "aboutTitle": "About Acme",
+    "aboutBody": "Acme SaaS is a reusable multi-language starter template. Replace this page with your product story, team, and mission before publishing.",
+    "careersTitle": "Careers",
+    "careersBody": "No openings are currently listed. Replace this page with your hiring information when you are ready.",
+    "privacyTitle": "Privacy",
+    "privacyBody": "This is a draft privacy-policy page, not legal advice. Replace it with your actual data collection, retention, sharing, rights, and contact details before publishing.",
+    "termsTitle": "Terms",
+    "termsBody": "This is a draft terms-of-use page, not legal advice. Replace it with your actual service terms, acceptable use, liability, termination, and jurisdiction before publishing.",
+    "contactTitle": "Contact",
+    "contactBody": "No contact destination has been configured yet. Add your support email, form, or contact details before publishing."
   }
 }

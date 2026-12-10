@@ -63,21 +63,37 @@
         "name": "Starter",
         "price": "$0",
         "description": "Untuk individu yang ingin mencoba produk.",
-        "features": ["1 proyek", "Analitik dasar", "Dukungan komunitas", "Dukungan email"]
+        "features": [
+          "1 proyek",
+          "Analitik dasar",
+          "Dukungan komunitas",
+          "Dukungan email"
+        ]
       },
       "pro": {
         "name": "Pro",
         "price": "$19",
         "description": "Untuk tim yang berkembang dan butuh lebih banyak fitur.",
-        "features": ["Proyek tanpa batas", "Analitik lanjutan", "Dukungan prioritas", "Integrasi kustom"]
+        "features": [
+          "Proyek tanpa batas",
+          "Analitik lanjutan",
+          "Dukungan prioritas",
+          "Integrasi kustom"
+        ]
       },
       "business": {
         "name": "Business",
         "price": "$49",
         "description": "Untuk organisasi dengan kebutuhan lanjutan.",
-        "features": ["Semua di Pro", "SSO & peran", "Manajer khusus", "Jaminan SLA"]
+        "features": [
+          "Semua di Pro",
+          "SSO & peran",
+          "Manajer khusus",
+          "Jaminan SLA"
+        ]
       }
-    }
+    },
+    "checkoutNotConnected": "Contoh harga saja. Checkout, pembayaran, dan pembatasan paket belum dikoneksikan."
   },
   "Auth": {
     "loginTitle": "Selamat datang kembali",
@@ -93,7 +109,35 @@
     "haveAccount": "Sudah punya akun?",
     "registerLink": "Daftar",
     "loginLink": "Masuk",
-    "forgotPassword": "Lupa kata sandi?"
+    "forgotPassword": "Lupa kata sandi?",
+    "passwordConfirm": "Konfirmasi kata sandi",
+    "loginPending": "Memproses…",
+    "registerPending": "Membuat akun…",
+    "forgotPasswordTitle": "Reset kata sandi",
+    "forgotPasswordSubtitle": "Masukkan email dan kami kirim instruksi reset.",
+    "forgotPasswordSent": "Jika akun ada, instruksi reset sudah dikirim.",
+    "forgotPasswordButton": "Kirim instruksi reset",
+    "resetPasswordTitle": "Pilih kata sandi baru",
+    "resetPasswordSubtitle": "Gunakan minimal 8 karakter. Tautan berlaku 1 jam.",
+    "resetPasswordButton": "Reset kata sandi",
+    "errors": {
+      "nameRequired": "Masukkan nama.",
+      "invalidEmail": "Masukkan alamat email yang valid.",
+      "passwordShort": "Kata sandi minimal 8 karakter.",
+      "passwordLong": "Kata sandi terlalu panjang.",
+      "passwordMismatch": "Kata sandi tidak cocok.",
+      "emailExists": "Akun dengan email ini sudah ada.",
+      "invalidCredentials": "Email atau kata sandi salah.",
+      "invalidToken": "Tautan reset tidak valid atau sudah kedaluwarsa.",
+      "invalidStatus": "Status tidak valid.",
+      "invalid": "Nilai tidak valid.",
+      "tooLong": "Satu atau lebih field terlalu panjang.",
+      "notFound": "Tidak ditemukan.",
+      "unauthorized": "Silakan masuk.",
+      "server": "Terjadi kesalahan. Coba lagi.",
+      "tooManyAttempts": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "forbiddenOrigin": "Permintaan diblokir karena berasal dari origin yang tidak tepercaya."
+    }
   },
   "Dashboard": {
     "title": "Dasbor",
@@ -102,7 +146,11 @@
       "revenue": "Pendapatan",
       "users": "Pengguna aktif",
       "conversion": "Konversi",
-      "growth": "Pertumbuhan"
+      "growth": "Pertumbuhan",
+      "projects": "Proyek",
+      "customers": "Pelanggan",
+      "activeProjects": "Proyek aktif",
+      "completedProjects": "Proyek selesai"
     },
     "recentActivity": "Aktivitas terbaru",
     "activityEmpty": "Hubungkan sumber data Anda untuk melihat aktivitas di sini.",
@@ -111,12 +159,14 @@
       "projects": "Proyek",
       "customers": "Pelanggan",
       "settings": "Pengaturan",
-      "backToHome": "Kembali ke beranda"
+      "backToHome": "Kembali ke beranda",
+      "logout": "Keluar"
     }
   },
   "Footer": {
     "tagline": "Bangun lebih cepat. Tumbuh lebih cerdas.",
     "product": "Produk",
+    "pricing": "Harga",
     "company": "Perusahaan",
     "legal": "Legal",
     "about": "Tentang",
@@ -128,5 +178,119 @@
   },
   "LanguageSwitcher": {
     "label": "Bahasa"
+  },
+  "Projects": {
+    "title": "Proyek",
+    "addTitle": "Tambah proyek",
+    "name": "Nama proyek",
+    "description": "Deskripsi",
+    "status": "Status",
+    "statuses": {
+      "planned": "Direncanakan",
+      "active": "Aktif",
+      "completed": "Selesai",
+      "archived": "Arsip"
+    },
+    "addButton": "Tambah proyek",
+    "saving": "Menyimpan…",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "confirmDelete": "Hapus proyek ini?",
+    "empty": "Belum ada proyek. Tambahkan proyek pertama.",
+    "errors": {
+      "nameRequired": "Nama proyek wajib diisi.",
+      "tooLong": "Satu atau lebih field terlalu panjang.",
+      "invalidStatus": "Status tidak valid.",
+      "unauthorized": "Silakan masuk.",
+      "notFound": "Proyek tidak ditemukan.",
+      "server": "Terjadi kesalahan. Coba lagi.",
+      "tooManyAttempts": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "forbiddenOrigin": "Permintaan diblokir karena berasal dari origin yang tidak tepercaya."
+    },
+    "search": "Cari",
+    "searchPlaceholder": "Cari…",
+    "filterStatus": "Filter status",
+    "allStatuses": "Semua status",
+    "noResults": "Tidak ada hasil yang cocok."
+  },
+  "Customers": {
+    "title": "Pelanggan",
+    "addTitle": "Tambah pelanggan",
+    "name": "Nama",
+    "email": "Email",
+    "company": "Perusahaan",
+    "phone": "Telepon",
+    "addButton": "Tambah pelanggan",
+    "saving": "Menyimpan…",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "confirmDelete": "Hapus pelanggan ini?",
+    "empty": "Belum ada pelanggan. Tambahkan pelanggan pertama.",
+    "errors": {
+      "nameRequired": "Nama pelanggan wajib diisi.",
+      "invalidEmail": "Masukkan email yang valid.",
+      "tooLong": "Satu atau lebih field terlalu panjang.",
+      "unauthorized": "Silakan masuk.",
+      "notFound": "Pelanggan tidak ditemukan.",
+      "server": "Terjadi kesalahan. Coba lagi.",
+      "tooManyAttempts": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "forbiddenOrigin": "Permintaan diblokir karena berasal dari origin yang tidak tepercaya."
+    },
+    "search": "Cari",
+    "searchPlaceholder": "Cari…",
+    "noResults": "Tidak ada hasil yang cocok."
+  },
+  "Settings": {
+    "title": "Pengaturan",
+    "profile": "Profil",
+    "name": "Nama",
+    "email": "Email",
+    "save": "Simpan",
+    "preferences": "Preferensi",
+    "language": "Bahasa",
+    "theme": "Tema",
+    "themeSystem": "Sistem",
+    "themeLight": "Terang",
+    "themeDark": "Gelap",
+    "notifications": "Aktifkan notifikasi",
+    "password": "Ubah kata sandi",
+    "currentPassword": "Kata sandi saat ini",
+    "newPassword": "Kata sandi baru",
+    "passwordConfirm": "Konfirmasi kata sandi baru",
+    "changePassword": "Ubah kata sandi",
+    "profileSaved": "Profil disimpan.",
+    "preferencesSaved": "Preferensi disimpan.",
+    "passwordSaved": "Kata sandi diubah.",
+    "errors": {
+      "nameRequired": "Nama wajib diisi.",
+      "invalidEmail": "Masukkan email yang valid.",
+      "emailExists": "Akun dengan email ini sudah ada.",
+      "passwordShort": "Kata sandi minimal 8 karakter.",
+      "passwordLong": "Kata sandi terlalu panjang.",
+      "passwordMismatch": "Kata sandi tidak cocok.",
+      "invalidCredentials": "Kata sandi saat ini salah.",
+      "invalid": "Nilai tidak valid.",
+      "notFound": "Tidak ditemukan.",
+      "unauthorized": "Silakan masuk.",
+      "server": "Terjadi kesalahan. Coba lagi.",
+      "tooManyAttempts": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "forbiddenOrigin": "Permintaan diblokir karena berasal dari origin yang tidak tepercaya."
+    }
+  },
+  "Info": {
+    "aboutTitle": "Tentang Acme",
+    "aboutBody": "Acme SaaS adalah template starter multi-bahasa yang bisa digunakan kembali. Ganti halaman ini dengan cerita produk, tim, dan misi kamu sebelum dipublikasikan.",
+    "careersTitle": "Karier",
+    "careersBody": "Belum ada lowongan yang tercantum. Ganti halaman ini dengan informasi rekrutmen kamu saat siap.",
+    "privacyTitle": "Privasi",
+    "privacyBody": "Ini halaman kebijakan privasi draft, bukan saran hukum. Ganti dengan data yang dikumpulkan, retensi, pembagian, hak, dan kontak nyata sebelum dipublikasikan.",
+    "termsTitle": "Ketentuan",
+    "termsBody": "Ini halaman ketentuan penggunaan draft, bukan saran hukum. Ganti dengan ketentuan layanan, aturan penggunaan, tanggung jawab, penghentian, dan yurisdiksi nyata.",
+    "contactTitle": "Kontak",
+    "contactBody": "Belum ada tujuan kontak yang dikonfigurasi. Tambahkan email support, formulir, atau detail kontak sebelum dipublikasikan."
   }
 }

@@ -1,6 +1,6 @@
 import { Hero } from "@/components/Hero";
 import { Features } from "@/components/Features";
-import { PricingSection } from "@/components/PricingSection";
+import { PricingSection } from "@/components/Features";
 import { setRequestLocale } from "next-intl/server";
 
 export default function HomePage({

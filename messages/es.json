@@ -63,21 +63,37 @@
         "name": "Starter",
         "price": "$0",
         "description": "Para personas que exploran el producto.",
-        "features": ["1 proyecto", "Analítica básica", "Soporte de la comunidad", "Soporte por email"]
+        "features": [
+          "1 proyecto",
+          "Analítica básica",
+          "Soporte de la comunidad",
+          "Soporte por email"
+        ]
       },
       "pro": {
         "name": "Pro",
         "price": "$19",
         "description": "Para equipos en crecimiento que necesitan más potencia.",
-        "features": ["Proyectos ilimitados", "Analítica avanzada", "Soporte prioritario", "Integraciones personalizadas"]
+        "features": [
+          "Proyectos ilimitados",
+          "Analítica avanzada",
+          "Soporte prioritario",
+          "Integraciones personalizadas"
+        ]
       },
       "business": {
         "name": "Business",
         "price": "$49",
         "description": "Para organizaciones con necesidades avanzadas.",
-        "features": ["Todo en Pro", "SSO y roles", "Gestor dedicado", "Garantía SLA"]
+        "features": [
+          "Todo en Pro",
+          "SSO y roles",
+          "Gestor dedicado",
+          "Garantía SLA"
+        ]
       }
-    }
+    },
+    "checkoutNotConnected": "Solo precios de ejemplo. Checkout, pagos y aplicación de planes no están conectados."
   },
   "Auth": {
     "loginTitle": "Bienvenido de nuevo",
@@ -93,7 +109,35 @@
     "haveAccount": "¿Ya tienes una cuenta?",
     "registerLink": "Regístrate",
     "loginLink": "Inicia sesión",
-    "forgotPassword": "¿Olvidaste tu contraseña?"
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "passwordConfirm": "Confirmar contraseña",
+    "loginPending": "Iniciando sesión…",
+    "registerPending": "Creando cuenta…",
+    "forgotPasswordTitle": "Restablecer contraseña",
+    "forgotPasswordSubtitle": "Introduce tu correo y te enviaremos instrucciones.",
+    "forgotPasswordSent": "Si existe una cuenta, se han enviado instrucciones.",
+    "forgotPasswordButton": "Enviar instrucciones",
+    "resetPasswordTitle": "Elige una nueva contraseña",
+    "resetPasswordSubtitle": "Usa al menos 8 caracteres. El enlace caduca en 1 hora.",
+    "resetPasswordButton": "Restablecer contraseña",
+    "errors": {
+      "nameRequired": "Introduce tu nombre.",
+      "invalidEmail": "Introduce un correo válido.",
+      "passwordShort": "La contraseña debe tener al menos 8 caracteres.",
+      "passwordLong": "La contraseña es demasiado larga.",
+      "passwordMismatch": "Las contraseñas no coinciden.",
+      "emailExists": "Ya existe una cuenta con este correo.",
+      "invalidCredentials": "El correo o la contraseña no son correctos.",
+      "invalidToken": "Este enlace no es válido o ha caducado.",
+      "invalidStatus": "Estado no válido.",
+      "invalid": "Valor no válido.",
+      "tooLong": "Uno o más campos son demasiado largos.",
+      "notFound": "No encontrado.",
+      "unauthorized": "Inicia sesión.",
+      "server": "Algo salió mal. Inténtalo de nuevo.",
+      "tooManyAttempts": "Demasiados intentos. Inténtalo de nuevo más tarde.",
+      "forbiddenOrigin": "Esta solicitud se bloqueó porque procede de un origen no confiable."
+    }
   },
   "Dashboard": {
     "title": "Panel",
@@ -102,7 +146,11 @@
       "revenue": "Ingresos",
       "users": "Usuarios activos",
       "conversion": "Conversión",
-      "growth": "Crecimiento"
+      "growth": "Crecimiento",
+      "projects": "Proyectos",
+      "customers": "Clientes",
+      "activeProjects": "Proyectos activos",
+      "completedProjects": "Proyectos completados"
     },
     "recentActivity": "Actividad reciente",
     "activityEmpty": "Conecta tu fuente de datos para ver la actividad aquí.",
@@ -111,12 +159,14 @@
       "projects": "Proyectos",
       "customers": "Clientes",
       "settings": "Configuración",
-      "backToHome": "Volver al inicio"
+      "backToHome": "Volver al inicio",
+      "logout": "Cerrar sesión"
     }
   },
   "Footer": {
     "tagline": "Construye más rápido. Crece mejor.",
     "product": "Producto",
+    "pricing": "Precios",
     "company": "Empresa",
     "legal": "Legal",
     "about": "Acerca de",
@@ -128,5 +178,119 @@
   },
   "LanguageSwitcher": {
     "label": "Idioma"
+  },
+  "Projects": {
+    "title": "Proyectos",
+    "addTitle": "Añadir proyecto",
+    "name": "Nombre del proyecto",
+    "description": "Descripción",
+    "status": "Estado",
+    "statuses": {
+      "planned": "Planificado",
+      "active": "Activo",
+      "completed": "Completado",
+      "archived": "Archivado"
+    },
+    "addButton": "Añadir proyecto",
+    "saving": "Guardando…",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "confirmDelete": "¿Eliminar este proyecto?",
+    "empty": "Aún no hay proyectos. Añade el primero.",
+    "errors": {
+      "nameRequired": "El nombre del proyecto es obligatorio.",
+      "tooLong": "Uno o más campos son demasiado largos.",
+      "invalidStatus": "Estado no válido.",
+      "unauthorized": "Inicia sesión.",
+      "notFound": "Proyecto no encontrado.",
+      "server": "Algo salió mal. Inténtalo de nuevo.",
+      "tooManyAttempts": "Demasiados intentos. Inténtalo de nuevo más tarde.",
+      "forbiddenOrigin": "Esta solicitud se bloqueó porque procede de un origen no confiable."
+    },
+    "search": "Buscar",
+    "searchPlaceholder": "Buscar…",
+    "filterStatus": "Filtrar por estado",
+    "allStatuses": "Todos los estados",
+    "noResults": "No hay resultados."
+  },
+  "Customers": {
+    "title": "Clientes",
+    "addTitle": "Añadir cliente",
+    "name": "Nombre",
+    "email": "Correo",
+    "company": "Empresa",
+    "phone": "Teléfono",
+    "addButton": "Añadir cliente",
+    "saving": "Guardando…",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "confirmDelete": "¿Eliminar este cliente?",
+    "empty": "Aún no hay clientes. Añade el primero.",
+    "errors": {
+      "nameRequired": "El nombre del cliente es obligatorio.",
+      "invalidEmail": "Introduce un correo válido.",
+      "tooLong": "Uno o más campos son demasiado largos.",
+      "unauthorized": "Inicia sesión.",
+      "notFound": "Cliente no encontrado.",
+      "server": "Algo salió mal. Inténtalo de nuevo.",
+      "tooManyAttempts": "Demasiados intentos. Inténtalo de nuevo más tarde.",
+      "forbiddenOrigin": "Esta solicitud se bloqueó porque procede de un origen no confiable."
+    },
+    "search": "Buscar",
+    "searchPlaceholder": "Buscar…",
+    "noResults": "No hay resultados."
+  },
+  "Settings": {
+    "title": "Configuración",
+    "profile": "Perfil",
+    "name": "Nombre",
+    "email": "Correo",
+    "save": "Guardar",
+    "preferences": "Preferencias",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themeSystem": "Sistema",
+    "themeLight": "Claro",
+    "themeDark": "Oscuro",
+    "notifications": "Activar notificaciones",
+    "password": "Cambiar contraseña",
+    "currentPassword": "Contraseña actual",
+    "newPassword": "Nueva contraseña",
+    "passwordConfirm": "Confirmar nueva contraseña",
+    "changePassword": "Cambiar contraseña",
+    "profileSaved": "Perfil guardado.",
+    "preferencesSaved": "Preferencias guardadas.",
+    "passwordSaved": "Contraseña cambiada.",
+    "errors": {
+      "nameRequired": "El nombre es obligatorio.",
+      "invalidEmail": "Introduce un correo válido.",
+      "emailExists": "Ya existe una cuenta con este correo.",
+      "passwordShort": "La contraseña debe tener al menos 8 caracteres.",
+      "passwordLong": "La contraseña es demasiado larga.",
+      "passwordMismatch": "Las contraseñas no coinciden.",
+      "invalidCredentials": "La contraseña actual no es correcta.",
+      "invalid": "Valor no válido.",
+      "notFound": "No encontrado.",
+      "unauthorized": "Inicia sesión.",
+      "server": "Algo salió mal. Inténtalo de nuevo.",
+      "tooManyAttempts": "Demasiados intentos. Inténtalo de nuevo más tarde.",
+      "forbiddenOrigin": "Esta solicitud se bloqueó porque procede de un origen no confiable."
+    }
+  },
+  "Info": {
+    "aboutTitle": "Acerca de Acme",
+    "aboutBody": "Acme SaaS es una plantilla inicial multilingüe reutilizable. Reemplaza esta página con tu historia, equipo y misión antes de publicar.",
+    "careersTitle": "Carreras",
+    "careersBody": "No hay vacantes publicadas. Reemplaza esta página con tu información de contratación cuando estés listo.",
+    "privacyTitle": "Privacidad",
+    "privacyBody": "Esta es una página de política de privacidad preliminar, no asesoría legal. Reemplázala con datos, retención, uso compartido, derechos y contacto reales.",
+    "termsTitle": "Términos",
+    "termsBody": "Esta es una página de términos de uso preliminar, no asesoría legal. Reemplázala con condiciones, uso aceptable, responsabilidad, terminación y jurisdicción reales.",
+    "contactTitle": "Contacto",
+    "contactBody": "No se ha configurado un destino de contacto. Añade email de soporte, formulario o datos de contacto antes de publicar."
   }
 }

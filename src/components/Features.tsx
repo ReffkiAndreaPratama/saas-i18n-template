@@ -1,6 +1,5 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
-import { routing } from "@/i18n/routing";
 
 export function Features() {
   const t = useTranslations("Features");
@@ -44,7 +43,7 @@ export function Features() {
 
 export function PricingSection() {
   const t = useTranslations("Pricing");
-  const locale = routing.defaultLocale;
+  const locale = useLocale();
 
   const plans = ["starter", "pro", "business"] as const;
 
@@ -58,6 +57,7 @@ export function PricingSection() {
           {t("title")}
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-slate-600">{t("subtitle")}</p>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-sm text-slate-500">{t("checkoutNotConnected")}</p>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {plans.map((key) => (
@@ -85,9 +85,7 @@ export function PricingSection() {
                 <span className="ml-1 text-sm text-slate-500">{t("perMonth")}</span>
               </p>
               <ul className="mt-6 space-y-3">
-                {(
-                  t(`plans.${key}.features` as any) as string[]
-                ).map((feature) => (
+                {(t.raw(`plans.${key}.features`) as string[]).map((feature) => (
                   <li key={feature} className="flex items-center gap-2 text-sm text-slate-700">
                     <span className="text-green-600">✓</span> {feature}
                   </li>

@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { useTranslations } from "next-intl";
-import { routing } from "@/i18n/routing";
+import { useLocale, useTranslations } from "next-intl";
 
 export function Hero() {
   const t = useTranslations("Hero");
-  const locale = routing.defaultLocale;
+  const locale = useLocale();
 
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-brand-50 to-white">

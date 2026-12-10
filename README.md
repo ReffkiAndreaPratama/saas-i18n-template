@@ -1,6 +1,6 @@
 # SaaS i18n Template (Next.js + next-intl)
 
-Template SaaS modern, siap produksi, dengan dukungan **multi-bahasa (i18n)** bawaan. Dibangun dengan Next.js App Router, TypeScript, Tailwind CSS, dan next-intl.
+Template SaaS modern dengan dukungan **multi-bahasa (i18n)**, autentikasi, persistence, dashboard, projects, customers, dan settings. Dibangun dengan Next.js App Router, TypeScript, Tailwind CSS, next-intl, SQLite (`node:sqlite`), dan password hashing Scrypt.
 
 ## Bahasa yang didukung
 - `en` – English (default)
@@ -16,6 +16,31 @@ Template SaaS modern, siap produksi, dengan dukungan **multi-bahasa (i18n)** baw
 - ✅ Tailwind CSS + komponen UI reusable
 - ✅ Metadata SEO per locale
 - ✅ Middleware untuk deteksi & redirect bahasa
+
+## Fungsional yang sudah bisa dipakai
+
+- Registrasi + login + logout; password di-hash dengan **scrypt**, session di `HttpOnly` cookie.
+- **Rate limiting** persisten SQLite untuk register, login, password reset, reset-password, dan change-password; key di-hash. **Same-origin checks** untuk mutasi API + `SameSite=Lax`. Multi-instance production perlu shared rate-limit store; `x-forwarded-for` hanya boleh dipercaya di belakang trusted reverse proxy.
+- **CSRF:** Origin/Referer + SameSite + HttpOnly session; permintaan cross-origin ditolak.
+- Password reset token satu kali + kedaluwarsa 1 jam. Di lokal, URL reset dicetak ke server log. Di production, set `PASSWORD_RESET_WEBHOOK_URL` untuk mengirim email lewat webhook (`{ to, subject, text }`); tanpa webhook, email tidak dikirim.
+- Data tersimpan per user di SQLite. Default file `.data/saas.sqlite`; override `DATABASE_PATH`. File database dan backup **tidak** dikomit.
+- Dashboard angka project/customer dari database + aktivitas terbaru, bukan angka palsu. Revenue/conversion/growth tidak dipalsukan karena sumbernya belum ada.
+- **Projects**: create/read/update/delete, deskripsi, status `planned` / `active` / `completed` / `archived`, pencarian nama/deskripsi + filter status.
+- **Customers**: create/read/update/delete nama, email, perusahaan, telepon, pencarian semua field utama.
+- **Settings**: profil nama/email, ganti password, bahasa, tema, notifikasi.
+- **Pricing** tetap ditampilkan; **checkout/payment, SSO, roles, SLA, dan billing belum dikoneksikan**.
+- Fitur existing i18n, landing page, komponen UI, routing, pricing cards, dan dashboard layout tetap dipertahankan.
+
+### Konfigurasi opsional
+
+Salin `.env.example` ke `.env.local` bila perlu:
+
+```bash
+DATABASE_PATH=
+PASSWORD_RESET_WEBHOOK_URL=
+```
+
+Untuk production, backup SQLite secara berkala, jalankan di host persistent (SQLite tidak cocok untuk filesystem serverless yang tidak persistent), gunakan `NEXT_PUBLIC_APP_URL`, HTTPS, dan set secret/webhook di secret manager. Jangan komit `.env`, `.env.local`, `.data/`, key, atau token.
 
 ## Struktur project
 ```
